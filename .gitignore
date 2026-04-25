@@ -1,0 +1,54 @@
+# Secrets
+*.env
+.env*
+credentials*
+*.key
+*_secret*
+**/api_keys*
+**/*token*
+
+# Private research notes (HUMMBL strategy — must never be pushed)
+notes/private/
+
+# Scratch
+**/scratch/
+*.swp
+*.tmp
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Models / data (large binaries)
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.h5
+data/raw/
+data/cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# arXiv PDFs (download locally for personal reading; don't commit)
+paper/*.pdf
+paper/*.djvu
