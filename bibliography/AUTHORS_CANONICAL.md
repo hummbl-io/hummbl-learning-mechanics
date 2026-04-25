@@ -1,38 +1,53 @@
 # Authors — Canonical Reference
 
 **Source**: arXiv 2604.21691 v1, fetched 2026-04-25.
-**Status**: FROZEN. Any agent edit requires diff vs arXiv re-fetch.
+**Status**: FROZEN as of 2026-04-25 update. Any agent edit requires diff vs arXiv re-fetch.
+
+**Update history**:
+- 2026-04-25 (initial): seeded from arXiv abstract + Imbue announcement (low-fidelity)
+- 2026-04-25 (Lane A v1): corrected per-author affiliations from arXiv HTML title-page extraction. Imbue announcement had several errors. Changes called out below.
 
 This file is the source of truth for author attribution in all swarm output.
 If an agent attributes a claim to an author, the name and order must match
 this file exactly. Discrepancies trigger rollback per `AGENTS.md`
 anti-fabrication protocol.
 
-## Author list (canonical order)
+## Author list (canonical order, with arXiv-confirmed affiliations)
 
-| # | Name              | Notes                                            |
-|---|-------------------|--------------------------------------------------|
-| 1 | Jamie Simon       | UC Berkeley physics PhD '24, Eigenthesis         |
-| 2 | Daniel Kunin      | Stanford; "Neural Mechanics" 2020 precursor      |
-| 3 | Alexander Atanasov| Harvard                                          |
-| 4 | Enric Boix-Adserà | NYU/Apple; FACT theorem co-author                |
-| 5 | Blake Bordelon    | Harvard; scaling theory                          |
-| 6 | Jeremy Cohen      | Edge of stability                                |
-| 7 | Nikhil Ghosh      | Berkeley; eigenframework                         |
-| 8 | Florentin Guth    | NYU/Flatiron; "Science plays the long game" essay|
-| 9 | Arthur Jacot      | NYU; NTK originator (Jacot/Gabriel/Hongler 2018) |
-|10 | Mason Kamb        |                                                  |
-|11 | Dhruva Karkada    | Berkeley; "atlas of deep learning" essay         |
-|12 | Eric J. Michaud   | Quanta hypothesis essay                          |
-|13 | Berkan Ottlik     |                                                  |
-|14 | Joseph Turnbull   | Eigenframework co-author                         |
+| # | Name              | Affiliation (arXiv)                  | Notes                                          |
+|---|-------------------|--------------------------------------|------------------------------------------------|
+| 1 | Jamie Simon       | UC Berkeley **and Imbue**            | First author. Email: james.simon@berkeley.edu. Berkeley physics PhD '24, "Eigenthesis". "Jamie" is short for James. |
+| 2 | Daniel Kunin      | UC Berkeley **(NOT Stanford)**       | Imbue announcement said Stanford — this was wrong. "Neural Mechanics" 2020 precursor (with Ganguli, Yamins, Tanaka, Sagastuy-Breña). |
+| 3 | Alexander Atanasov| Harvard University                   |                                                |
+| 4 | Enric Boix-Adserà | University of Pennsylvania **(NOT NYU/Apple)** | Imbue/prelim said NYU/Apple — corrected. FACT theorem co-author. |
+| 5 | Blake Bordelon    | Harvard University                   | Scaling theory                                 |
+| 6 | Jeremy Cohen      | Flatiron Institute **(specific affiliation; was just "edge of stability")** | Edge of stability (Cohen 2021a) |
+| 7 | Nikhil Ghosh      | Flatiron Institute **(NOT Berkeley)**| Imbue/prelim implied Berkeley — corrected. Eigenframework co-author. |
+| 8 | Florentin Guth    | NYU & Flatiron Institute             | "Science plays the long game" companion essay  |
+| 9 | Arthur Jacot      | New York University                  | NTK originator (Jacot/Gabriel/Hongler 2018)    |
+|10 | Mason Kamb        | Stanford University **(was unspecified)** |                                          |
+|11 | Dhruva Karkada    | UC Berkeley                          | "Atlas of deep learning" companion essay       |
+|12 | Eric J. Michaud   | Astera Institute                     | Quanta hypothesis (companion essay + own preprint) |
+|13 | Berkan Ottlik     | University of Pennsylvania **(was unspecified)** |                                    |
+|14 | Joseph Turnbull   | UC Berkeley **(was unspecified)**    | Eigenframework co-author                       |
 
-## Affiliations (per Imbue announcement 2026-04-24)
+## Affiliations (institutional summary)
 
-Berkeley, Harvard, NYU, Stanford, Flatiron Institute, Penn, Astera Institute.
+- **UC Berkeley**: Simon, Kunin, Karkada, Turnbull (4)
+- **Harvard**: Atanasov, Bordelon (2)
+- **University of Pennsylvania**: Boix-Adserà, Ottlik (2)
+- **Flatiron Institute**: Cohen, Ghosh, Guth (3, with Guth joint with NYU)
+- **NYU**: Jacot, Guth (2, with Guth joint with Flatiron)
+- **Stanford**: Kamb (1)
+- **Astera Institute**: Michaud (1)
+- **Imbue**: Simon (joint with Berkeley) (1)
 
-Per-author affiliations not on arXiv abstract page; **Lane A must confirm from
-PDF title page**.
+**Note on Imbue announcement** (Kanjun Qiu / Josh Albrecht, 2026-04-24): listed
+authors at "Berkeley, Harvard, NYU, Stanford, Flatiron, Penn, Astera." This
+list of institutions was correct *as a set* — but the Imbue post left
+per-author mapping unclear, and the prelim-brief inferences about specific
+authors (Kunin → Stanford, Boix-Adserà → NYU/Apple, Ghosh → Berkeley) were
+wrong. Always prefer the arXiv title page over secondary announcements.
 
 ## Common attribution traps to avoid
 

@@ -1,0 +1,30 @@
+claim	section	citation_key	notes
+deep linear networks as solvable toy models	2.1	Saxe2014	[UNVERIFIED via WebFetch] cited in 2.1
+NTK / infinite-width linearization	2.1, 2.2	Jacot2018	NTK origin paper (Jacot, Gabriel, Hongler)
+infinite-width Bayesian view	2.1	Lee2019	cited in 2.1
+deep linear net dynamics	2.1	Arora2019c	cited in 2.1; "c" suffix suggests multiple Arora 2019 papers
+eigenlearning / kernel regression learning curves	2.1	Simon2023a	cited in 2.1; matches Simon's prior eigenframework work
+Bayesian inference in infinite NNs	2.2	Neal1996	classical reference; Bayesian neural networks book
+mean-field limits of two-layer networks	2.2	Chizat2019	cited in 2.2
+muP / hyperparameter transfer	2.2, 2.4	YangHu2021	"Tensor Programs IV" / Yang & Hu spectral condition
+dynamical mean-field theory in deep learning	2.2	BordelonPehlevan2022	cited in 2.2
+neural scaling laws (Kaplan)	2.3	Kaplan2020	"Scaling Laws for Neural Language Models"
+empirical scaling pre-Kaplan	2.3	Hestness2017	earlier scaling-law work at Baidu
+edge of stability / sharpness near 2/eta	2.3	Cohen2021a	specific quantitative claim — value 2/eta
+neural collapse	2.3	Papyan2020	"Prevalence of neural collapse during the terminal phase"
+recursive feature machines / coarse hidden rep stats	2.3	Radhakrishnan2024	cited in 2.3
+large-batch SGD / linear scaling rule	2.4	Goyal2017	"Accurate, Large Minibatch SGD"
+SGD as approximate Bayesian inference	2.4	Mandt2017	cited in 2.4
+SGD noise scale and minima	2.4	Jastrzebski2017	"Three Factors Influencing Minima in SGD"
+Chinchilla / compute-optimal scaling	2.4	Hoffmann2022	"Training Compute-Optimal Large Language Models"
+physics ⇄ biology framing for learning mech ⇄ mech interp	3.1	(this paper)	[UNVERIFIED via WebFetch] direct quote; verify in PDF
+edge of stability open problem	5 (OD 8)	(this paper)	cross-references §2.3
+Discretization Hypothesis	2.2, 5 (OD 5)	(this paper)	named hypothesis introduced in this synthesis
+seven desiderata for learning mechanics	1.1	(this paper)	novel taxonomy in this paper
+five named objections + responses	4	(this paper)	skepticism section structure
+
+# Notes
+# - "(this paper)" means the claim is internal to 2604.21691 itself, not a citation pull
+# - All [UNVERIFIED] tags require Lane A v2 PDF re-verification
+# - Author attribution must match bibliography/AUTHORS_CANONICAL.md
+# - Lane B should expand this map to the remaining sections (1.2, 1.3, 2.5, 3, 6) once Lane A v2 lands
