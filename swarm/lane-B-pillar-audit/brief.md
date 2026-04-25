@@ -27,6 +27,9 @@ For each of the five pillars (a-e), independently evaluate:
 
 - `swarm/lane-A-deep-read/output/canonical-summary.md` (REQUIRED — lane is
   blocked on this)
+- `paper/abstract.md` (frozen)
+- `bibliography/AUTHORS_CANONICAL.md` (frozen — source of truth for every
+  author attribution; mismatches trigger rollback per AGENTS.md)
 - arXiv full text
 - Primary literature per pillar (each pillar lead identifies their corpus)
 

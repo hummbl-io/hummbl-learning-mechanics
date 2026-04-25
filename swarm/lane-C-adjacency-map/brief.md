@@ -30,6 +30,9 @@ voices have written.
 ## Inputs
 
 - `swarm/lane-A-deep-read/output/canonical-summary.md` (REQUIRED)
+- `paper/abstract.md` (frozen)
+- `bibliography/AUTHORS_CANONICAL.md` (frozen — required when attributing
+  positions to learning-mechanics co-authors vs adjacent-field researchers)
 - Public statements from each adjacent camp, especially post-2026-04-23
   reactions
 - Imbue podcast and YouTube discussion (transcripts where available)

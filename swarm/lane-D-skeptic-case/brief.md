@@ -39,6 +39,9 @@ possible or is not important" — Lane D's job is to:
 
 - `swarm/lane-A-deep-read/output/canonical-summary.md` (REQUIRED — especially
   the rebuttal section)
+- `paper/abstract.md` (frozen)
+- `bibliography/AUTHORS_CANONICAL.md` (frozen — required when attributing
+  skeptic positions to named individuals; do not invent positions)
 - Public skeptic statements
 
 ## Deliverables

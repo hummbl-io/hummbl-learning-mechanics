@@ -28,6 +28,8 @@ HUMMBL's positioning?
 ## Inputs
 
 - `swarm/lane-A-deep-read/output/canonical-summary.md` (REQUIRED)
+- `paper/abstract.md` (frozen)
+- `bibliography/AUTHORS_CANONICAL.md` (frozen)
 - HUMMBL positioning memory (`~/.claude/projects/.../memory/`):
   - `project_guardian_agent_market.md`
   - `project_chief_of_staff.md`

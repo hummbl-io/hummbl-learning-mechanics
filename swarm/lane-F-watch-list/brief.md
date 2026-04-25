@@ -32,6 +32,9 @@ site activity will reveal whether the field is forming or stalling.
 
 ## Inputs
 
+- `bibliography/AUTHORS_CANONICAL.md` (frozen — required when noting
+  community reactions; distinguish co-author amplification from outside
+  endorsement based on this list)
 - Bookmarks list (URL + last-checked date)
 - RSS feed delta from prior check
 
