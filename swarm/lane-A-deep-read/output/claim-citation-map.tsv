@@ -23,8 +23,98 @@ Discretization Hypothesis	2.2, 5 (OD 5)	(this paper)	named hypothesis introduced
 seven desiderata for learning mechanics	1.1	(this paper)	novel taxonomy in this paper
 five named objections + responses	4	(this paper)	skepticism section structure
 
+# --- v2 additions: §2.5, §3, §3.1 (verified from PDF) ---
+universal performance: convnets vs transformers match	2.5	Liu2022	matching compute, data, training recipe
+universal performance: convnets vs transformers match	2.5	Smith2023	follow-up
+diffusion: transformers/UNets generate near-identical images from same noise	2.5	Zhang2024	cross-architecture identity
+inductive bias toward locality + geometric adaptivity in diffusion	2.5	Kadkhodaie2024
+inductive bias quantitative predictions in diffusion	2.5	KambGanguli2025	Kamb is co-author on the synthesis paper
+inductive bias quantitative predictions in diffusion	2.5	Niedoba2025
+no-free-lunch theorem	2.5	Wolpert1996
+power-law spectra / sparsity / multiscale in natural images	2.5	OlshausenField1996
+wavelet bases for signals	2.5	Mallat1999
+Zipf law in text	2.5	Li2002
+Zipf law universal	2.5	Piantadosi2014
+hierarchical compositional structure shared between images and text	2.5	Cagnetta2024	multiple Cagnetta refs
+similar reps across init/width/architecture	2.5	Raghu2017
+similar reps across init/width/architecture	2.5	Kornblith2019
+similar reps across init/width/architecture	2.5	Bansal2021
+similar reps across modalities (vision/language)	2.5	Huh2024	"Platonic representation hypothesis"
+similar reps across architectures	2.5	Moschella2022
+similar reps across training datasets (ImageNet, Places-365)	2.5	LencVedaldi2015
+universality of reps depends on similarity metric	2.5	Groger2026
+representation similarity metrics survey	2.5	Sucholutsky2023
+representation similarity metrics survey	2.5	Klabunde2025
+random feature representational convergence	2.5	RahimiRecht2007
+deep linear net implicit reg	2.5	ZiyinChuang2025
+identifiability theory for representational convergence	2.5	Hyvarinen2024
+
+# §3 - Relations to other perspectives
+classical learning theory framing	3	Bartlett2021	expressivity / complexity / efficiency
+modern statistical view: implicit bias to simple functions	3	Wilson2025
+information bottleneck	3	ShwartzZivTishby2017
+information bottleneck	3	XuRaginsky2017
+physics of ML Hopfield	3	Hopfield1982
+physics of ML spin-glass	3	Amit1985	Amit/Gutfreund/Sompolinsky
+physics of ML Gardner	3	Gardner1988
+physics-of-DL review	3	Zdeborova2020
+physics-of-DL review	3	Bahri2020
+neuroscience: inference framing	3	Dayan1995
+neuroscience: free-energy	3	Friston2010
+SLT origin (Watanabe)	3	Watanabe2009	cited as basis for developmental interp / SLT camp
+SLT applied to NN training	3	Hoogland2023	developmental interp paper
+
+# §3.1 - mech interp working assumptions and citations
+linear representability	3.1	Mikolov2013	word2vec analogies
+linear representability	3.1	Park2023a
+linear representability	3.1	Nanda2023b
+linear representability	3.1	MarksTegmark2023
+linear representability	3.1	Jiang2024
+linear representability	3.1	Csordas2024
+locality of features/circuits	3.1	Meng2022	ROME paper
+locality of features/circuits	3.1	Wang2022
+locality of features/circuits	3.1	Conmy2023	ACDC
+locality of features/circuits	3.1	Arora2025
+sparsity (sparse autoencoders)	3.1	Cunningham2023
+sparsity (sparse autoencoders)	3.1	Bricken2023	Anthropic SAE paper
+compositionality	3.1	Thorpe1989
+compositionality	3.1	Smolensky1990
+compositionality	3.1	Lepori2023
+compositionality	3.1	Schug2023
+compositionality	3.1	Ramesh2023
+induction heads (training dynamics)	3.1	Elhage2021
+induction heads	3.1	Olsson2022
+grokking + progress measures	3.1	Nanda2023a
+sudden phase transitions in circuit formation	3.1	Elhage2022
+sudden phase transitions in circuit formation	3.1	Chen2023
+sudden phase transitions in circuit formation	3.1	Gopalani2024
+sudden phase transitions in circuit formation	3.1	Park2024
+"nothing in biology except in light of evolution" framing	3.1	Saphra2022
+mech-interp split into ambitious vs pragmatic camps (Lane C critical)	3.1 fn 12	SaphraWiegreffe2024
+mech interp ← learning mechanics: induction heads	3.1	Bietti2023	co-author on this paper
+mech interp ← learning mechanics: induction heads	3.1	Reddy2023
+mech interp ← learning mechanics: induction heads	3.1	Nichani2024
+Fourier features in algebraic tasks	3.1	Morwani2023
+Fourier features in algebraic tasks	3.1	Kunin2025	co-author on this paper (Kunin is author #2)
+Fourier features in algebraic tasks	3.1	Marchetti2026
+geometry of features from data correlations	3.1	Engels2024
+geometry of features from data correlations	3.1	Prieto2025
+geometry of features from data correlations	3.1	Karkada2026	co-author on this paper (Karkada is author #11)
+
+# §4 - Skepticism responses include
+NTK-based data attribution	4	Park2023b
+theoretically motivated optimizers	4	Gupta2018	Shampoo
+theoretically motivated optimizers	4	Jordan2024	Muon
+LLM personality/goals	4	Betley2026	cited in O3 response, also in acknowledgements
+Marr's levels of analysis	4 fn 14	Marr2010	classic computer-vision theory book
+
+# §6.1 - Tenet 4 references
+Yang et al. example of theory-driven engineering	6.1 fn 15	Yang2022	muP / hyperparameter transfer
+
 # Notes
 # - "(this paper)" means the claim is internal to 2604.21691 itself, not a citation pull
 # - All [UNVERIFIED] tags require Lane A v2 PDF re-verification
 # - Author attribution must match bibliography/AUTHORS_CANONICAL.md
-# - Lane B should expand this map to the remaining sections (1.2, 1.3, 2.5, 3, 6) once Lane A v2 lands
+# - Lane B should expand pillar-specific citations from §2.1-§2.4 (still v1 / WebFetch fidelity)
+# - Citations from § 3 and 3.1 are page-21+22 in the PDF; useful for Lane C adjacency map
+# - "co-author on this paper" notes flag self-citations relevant to evaluating bias
