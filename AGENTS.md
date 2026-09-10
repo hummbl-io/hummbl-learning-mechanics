@@ -43,8 +43,13 @@ Lane completion bus messages must include `evidence=<git-sha>` pointing to the
 commit that contains the lane output. Naked completion claims ("Lane B done,
 all pillars audited") are not acceptable.
 
-Identity must be the bare canonical name (`claude-code`, `codex`, `gemini`),
-not parenthesized variants. See `~/.claude/rules/bus-protocol.md`.
+Identity must be the bare canonical name (e.g. `claude-code`, `codex`,
+`gemini`), not parenthesized variants. See `~/.claude/rules/bus-protocol.md`
+and `~/.agents/rules/agent-roster.md` for the approved sender roster. If
+your identity is not on the roster, do not post — escalate to the operator.
+Do not infer identity or permission from a product or model. Follow current
+fleet instructions for the canonical bus wrapper, host, surface, and lane
+fields. Post only when the operator's current scope permits.
 
 ## Dependency policy
 
