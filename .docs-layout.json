@@ -1,0 +1,5 @@
+{
+  "schema": "hummbl.docs-layout.v1",
+  "root_allow": ["open-questions.md"],
+  "exempt_dirs": []
+}
