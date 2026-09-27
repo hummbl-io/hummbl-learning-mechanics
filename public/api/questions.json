@@ -1,0 +1,72 @@
+[
+  {
+    "num": 1,
+    "title": "Simple, solvable models of genuinely deep, nonlinear learning?",
+    "summary": "Unify deep linear net dynamics with kernel methods' function-learning nonlinearity. Apply to SSL, RL, and diffusion.",
+    "cross_ref": "\u00a72.1-\u00a72.2 (Solvable settings & tractable limits)",
+    "domain": "Solvability"
+  },
+  {
+    "num": 2,
+    "title": "Theory capable of capturing natural data?",
+    "summary": "What minimal data statistics drive learning? Do they vary predictably by model architecture and training stage?",
+    "cross_ref": "\u00a72.5 (Universality classes)",
+    "domain": "Data Statistics"
+  },
+  {
+    "num": 3,
+    "title": "Does deep learning implicitly minimize functional complexity?",
+    "summary": "Kolmogorov, circuit complexity, or weight norm? Do mechanistic interpretability sparse features arise as solutions?",
+    "cross_ref": "\u00a73.1 (Mechanistic interpretability)",
+    "domain": "Complexity"
+  },
+  {
+    "num": 4,
+    "title": "Formally define learned features.",
+    "summary": "Can linear representability, locality, sparsity, and compositionality be rigorously derived from training dynamics?",
+    "cross_ref": "\u00a73.1 (Feature theory)",
+    "domain": "Features"
+  },
+  {
+    "num": 5,
+    "title": "The Discretization Hypothesis.",
+    "summary": "Finite networks as discretized approximations to infinite limits; what does the limiting continuum look like?",
+    "cross_ref": "\u00a72.1-\u00a72.2 (Infinite limits)",
+    "domain": "Continuum Limits"
+  },
+  {
+    "num": 6,
+    "title": "Eliminate all hyperparameters.",
+    "summary": "Can we systematically reach zero hyperparameters via self-tuning dynamics, or are some fundamentally irreducible?",
+    "cross_ref": "\u00a72.4 (Hyperparameters)",
+    "domain": "Optimization"
+  },
+  {
+    "num": 7,
+    "title": "Predict scaling law exponents a priori.",
+    "summary": "No current framework can robustly predict power-law exponents across realistic transformer settings from first principles.",
+    "cross_ref": "\u00a72.3 (Empirical laws)",
+    "domain": "Scaling Laws"
+  },
+  {
+    "num": 8,
+    "title": "Loss curvature \u21c4 architecture, features, generalization.",
+    "summary": "Progressive sharpening, edge of stability, and why curvature regularization sometimes dramatically aids generalization.",
+    "cross_ref": "\u00a72.3 (Loss landscape)",
+    "domain": "Geometry"
+  },
+  {
+    "num": 9,
+    "title": "What makes a good optimizer?",
+    "summary": "Why Adam and Muon consistently outperform SGD on large-scale language models; geometric and preconditioning foundations.",
+    "cross_ref": "\u00a72.4 (Optimization theory)",
+    "domain": "Optimizers"
+  },
+  {
+    "num": 10,
+    "title": "Representation universality classes.",
+    "summary": "When and why do distinct architectures converge to geometrically similar representations? Defining canonical metrics.",
+    "cross_ref": "\u00a72.5 (Universality)",
+    "domain": "Universality"
+  }
+]

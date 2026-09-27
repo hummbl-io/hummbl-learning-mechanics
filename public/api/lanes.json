@@ -1,0 +1,38 @@
+[
+  {
+    "id": "lane-A",
+    "name": "Lane A: Canonical Deep Read",
+    "focus": "Verbatim mathematical claims, theorem structure, solvable limits, and precise section extractions.",
+    "status": "Active"
+  },
+  {
+    "id": "lane-B",
+    "name": "Lane B: Pillar Audit",
+    "focus": "5 core pillars: Solvable Settings, Tractable Limits, Empirical Laws, Hyperparameters, and Universality.",
+    "status": "Active"
+  },
+  {
+    "id": "lane-C",
+    "name": "Lane C: Adjacency Map",
+    "focus": "Connecting DL theory to Statistical Physics, Differential Geometry, NTK theory, and Dynamical Systems.",
+    "status": "Active"
+  },
+  {
+    "id": "lane-D",
+    "name": "Lane D: Skeptic Case & Falsification",
+    "focus": "Counter-theories, empirical breakdown edge-cases, and strict falsification criteria for theoretical claims.",
+    "status": "Active"
+  },
+  {
+    "id": "lane-E",
+    "name": "Lane E: HUMMBL Architectural Implications",
+    "focus": "Applying theoretical findings to zero-marginal-cost edge inference, model routing, and token distillation.",
+    "status": "Active"
+  },
+  {
+    "id": "lane-F",
+    "name": "Lane F: Watch List & Upstream Tracker",
+    "focus": "Tracking upstream author publications, learningmechanics.pub updates, and follow-on preprints.",
+    "status": "Active"
+  }
+]

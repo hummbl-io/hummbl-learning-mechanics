@@ -1,0 +1,9 @@
+{
+  "name": "HUMMBL Learning Mechanics",
+  "short_name": "LearningMechanics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#8b5cf6",
+  "description": "Research environment for the scientific theory of deep learning at learning-mechanics.hummbl.dev"
+}

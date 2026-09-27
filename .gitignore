@@ -52,3 +52,8 @@ Thumbs.db
 # arXiv PDFs (download locally for personal reading; don't commit)
 paper/*.pdf
 paper/*.djvu
+
+# HUMMBL fleet
+_internal/
+_between/
+_external/
