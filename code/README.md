@@ -7,7 +7,7 @@ third-party deps allowed.
 
 - Pin deps in `requirements.txt` if any are added
 - Respect Anvil thermal+game policy: no GPU training during games
-  (see `~/.claude/projects/.../memory/feedback_thermal.md`)
+  (operator's Anvil thermal policy — fleet memory, internal)
 - Prefer nodezero (Mac Mini M4 Pro) for sustained inference; Anvil RTX 3080
   Ti is fine for short experiments
 - Stdlib-only is encouraged where viable but not required (ADR-001 governs

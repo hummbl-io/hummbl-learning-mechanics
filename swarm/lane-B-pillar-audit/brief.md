@@ -1,6 +1,6 @@
 # Lane B — Pillar Audit
 
-**Owner**: TBD (recommend split: one sub-lane per pillar)
+**Owner**: unassigned (planned) (recommend split: one sub-lane per pillar)
 **Status**: pending — BLOCKED on Lane A
 **Output dir**: `swarm/lane-B-pillar-audit/output/`
 **Started**: —

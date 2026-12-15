@@ -1,6 +1,6 @@
 # Lane F — Watch List
 
-**Owner**: TBD (recommend cron-scheduled or weekly manual)
+**Owner**: unassigned (planned) (recommend cron-scheduled or weekly manual)
 **Status**: pending
 **Output dir**: `swarm/lane-F-watch-list/output/`
 **Started**: —

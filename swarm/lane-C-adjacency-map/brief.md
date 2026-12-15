@@ -1,6 +1,6 @@
 # Lane C — Adjacency Map
 
-**Owner**: TBD
+**Owner**: unassigned (planned)
 **Status**: pending — BLOCKED on Lane A
 **Output dir**: `swarm/lane-C-adjacency-map/output/`
 **Started**: —

@@ -6,7 +6,7 @@ Research environment for the multi-agent swarm reading and analyzing
 ## Status
 - **Phase**: Scaffold (2026-04-25)
 - **Lead**: Reuben Bowlby
-- **Repo**: HUMMBL solo R&D (Anvil-local; Gitea push deferred until structure firms up)
+- **Repo**: HUMMBL solo R&D (public on GitHub, `hummbl-io` org)
 
 ## What this repo is
 - A working environment for swarm lanes A-F (see `swarm/`)
@@ -17,7 +17,7 @@ Research environment for the multi-agent swarm reading and analyzing
 
 ## What this repo is NOT
 - Not a founder-mode component (ADR-001 stdlib-only does not govern this repo; see `AGENTS.md`)
-- Not yet public — HUMMBL strategy notes live in `notes/private/` (gitignored)
+- Public repo — HUMMBL strategy notes are not part of this repository
 - Not a re-implementation effort — primary goal is *reading*, not *building*
 
 ## Provenance and trust
