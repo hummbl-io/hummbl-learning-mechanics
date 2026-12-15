@@ -77,3 +77,7 @@ open-questions.md            mirror of learningmechanics.pub Open Questions
 3. Read `paper/abstract.md` and `bibliography/AUTHORS_CANONICAL.md`
 4. Produce output in `swarm/<your-lane>/output/`
 5. Post completion to bus with `evidence=<commit-sha>`
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
