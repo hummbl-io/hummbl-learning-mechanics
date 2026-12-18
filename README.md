@@ -17,7 +17,7 @@ Research environment for the multi-agent swarm reading and analyzing
 
 ## What this repo is NOT
 - Not a founder-mode component (ADR-001 stdlib-only does not govern this repo; see `AGENTS.md`)
-- Public repo — HUMMBL strategy notes are not part of this repository
+- Not the place for HUMMBL strategy notes — this public repo carries R&D only
 - Not a re-implementation effort — primary goal is *reading*, not *building*
 
 ## Provenance and trust

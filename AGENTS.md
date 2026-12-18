@@ -55,9 +55,9 @@ fields. Post only when the operator's current scope permits.
 
 This repo is HUMMBL solo R&D. Tier-3 (test/dev) per ADR-001 — third-party deps
 allowed in `code/`. Pin versions in `code/requirements.txt` if added. GPU-using
-code respects Anvil's thermal+game policy (no training during games per
-the operator's Anvil thermal policy (no GPU training during games; fleet memory, internal)). Prefer routing sustained
-inference to nodezero (M4 Pro) over Anvil where context allows.
+code respects Anvil's thermal+game policy (no GPU training during games;
+fleet memory, internal). Route sustained inference off Anvil where context
+allows.
 
 ## Push policy
 
