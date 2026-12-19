@@ -77,3 +77,9 @@ open-questions.md            mirror of learningmechanics.pub Open Questions
 3. Read `paper/abstract.md` and `bibliography/AUTHORS_CANONICAL.md`
 4. Produce output in `swarm/<your-lane>/output/`
 5. Post completion to bus with `evidence=<commit-sha>`
+
+## License
+
+Dual-licensed under MIT OR Apache-2.0 — see [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT), and [LICENSE-APACHE](LICENSE-APACHE).
+
+The paper text in `paper/2604.21691v1.txt` is third-party material; the repository license does not apply to it. See the [arXiv record](https://arxiv.org/abs/2604.21691) for its license terms.
