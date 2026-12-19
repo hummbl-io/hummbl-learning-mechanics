@@ -1,6 +1,6 @@
 # Lane A — Deep Read
 
-**Owner**: TBD (recommend `claude-code` apex or sonnet for primary read)
+**Owner**: unassigned (planned) (recommend `claude-code` apex or sonnet for primary read)
 **Status**: pending
 **Output dir**: `swarm/lane-A-deep-read/output/`
 **Started**: —

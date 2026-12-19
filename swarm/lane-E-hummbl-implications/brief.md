@@ -30,7 +30,7 @@ HUMMBL's positioning?
 - `swarm/lane-A-deep-read/output/canonical-summary.md` (REQUIRED)
 - `paper/abstract.md` (frozen)
 - `bibliography/AUTHORS_CANONICAL.md` (frozen)
-- HUMMBL positioning memory (`~/.claude/projects/.../memory/`):
+- HUMMBL positioning notes (fleet memory, internal — not in this repo):
   - `project_guardian_agent_market.md`
   - `project_chief_of_staff.md`
   - `research_last_economy.md`

@@ -1,6 +1,6 @@
 # Lane D — Skeptic Case
 
-**Owner**: TBD
+**Owner**: unassigned (planned)
 **Status**: pending — BLOCKED on Lane A
 **Output dir**: `swarm/lane-D-skeptic-case/output/`
 **Started**: —
