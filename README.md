@@ -81,3 +81,5 @@ open-questions.md            mirror of learningmechanics.pub Open Questions
 ## License
 
 Dual-licensed under MIT OR Apache-2.0 — see [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT), and [LICENSE-APACHE](LICENSE-APACHE).
+
+The paper text in `paper/2604.21691v1.txt` is third-party material; the repository license does not apply to it. See the [arXiv record](https://arxiv.org/abs/2604.21691) for its license terms.
